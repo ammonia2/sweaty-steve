@@ -38,8 +38,9 @@ const scan = (name, w, h) => IMG(fig(`hand/${name}`), w, h, 'jpg');
 
 const children = [
   TITLE('Nash vs PPO: equilibrium play in a physics football game'),
-  P('Game Theory semester project. Group: Abdullah, Saim, Shahmeer, Hasaan, Ali. Code and data: `github.com/ammonia2/sweaty-steve`; the game: `github.com/ammonia2/football-bangers`.'),
-  TODO('[Fill in: course code, instructor, student IDs, submission date.]'),
+  P('Game Theory semester project. Instructor: Mahnoor Tariq.'),
+  P('Group: Abdullah (23i-0121), Saim (23i-2065), Hasaan (23i-0094), Shahmeer (23i-0119), Ali (23i-0076).'),
+  P('Code and data: `github.com/ammonia2/sweaty-steve`; the game: `github.com/ammonia2/football-bangers`.'),
 
   H1('1. Problem and reading'),
   P('The game is a two-player "head football" match. Each player has one head and one boot. There is a ball and two goals, and the first to 7 goals wins. The physics is a deterministic Box2D simulation stepped 30 times a second (one *tick*). The same state and the same button presses always give the same next state, so a match can be saved, played forward and restored exactly.'),
