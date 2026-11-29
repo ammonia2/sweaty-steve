@@ -16,11 +16,11 @@ Each person owns code and the report section that goes with it.
 
 | Person | Code | Report section |
 |---|---|---|
-| Abdullah (game owner) | `gtbots/env.py`, `gtbots/evaluator.py`, `gtbots/bots/nash.py`, `gtbots/scoring/`, `game/` | Problem statement, design, lookahead |
-| Saim (game owner) | `gtbots/bots/ppo.py`, `gtbots/bots/scripted.py`, match runner | Repeated games |
-| Shahmeer | `gtbots/solvers/` | Normal form, one snapshot solved by hand |
-| Hasaan | `gtbots/bots/bayesian.py` | Bayesian payoffs and equilibrium check |
-| Ali | `gtbots/tournament.py`, `gtbots/replicator.py`, results screen; runs the tournaments (14-core machine), including the commitment-length experiment in `experiments/README.md` | Evolutionary; information sets, recall, mixed vs behavioral |
+| Abdullah (game owner) | `gtbots/env.py`, `gtbots/evaluator.py`, `gtbots/bots/nash.py`, `gtbots/scoring/`, `game/` | Problem statement, design, lookahead; information sets, recall, mixed vs behavioral (hand calculation A.2); assembled report |
+| Saim (game owner) | `gtbots/bots/ppo.py`, `gtbots/bots/scripted.py`, match runner | Repeated games (A.3) |
+| Shahmeer | `gtbots/solvers/` | Normal form, one snapshot solved by hand (A.1) |
+| Hasaan | `gtbots/bots/bayesian.py` | Bayesian payoffs and equilibrium check (A.4) |
+| Ali | `gtbots/tournament.py`, `gtbots/replicator.py`, results screen; runs the tournaments (14-core machine), including the commitment-length experiment in `experiments/README.md` | Evolutionary (hand calculation A.5) |
 
 ## Interfaces
 
@@ -53,3 +53,5 @@ Each person owns code and the report section that goes with it.
 | 2026-11-24 | Hasaan | `bots/bayesian.py`: belief over opponent types (PPO, rusher, camper), Bayes' update with smoothing and a belief floor, best reply `argmax(M @ q)` on the Nash bot's payoff matrix and commitment, per-plan log; `mirror()` builds the opponent's view (checked against the server's) | branch `hasaan/bayesian-bot`: ea20475, 627489b, 9fa24e3, 20fda8e, d2c5159 |
 | 2026-11-24 | Hasaan | `tests/test_bayesian.py`, `tests/test_bayesian_convergence.py`: unit checks, and the belief converging to the true type against PPO, rusher and camper from both ends | branch `hasaan/bayesian-bot`: c5e00ea and the commits above |
 | 2026-11-25 | Ali | `experiments/commitment.py`, `experiments/tournament_run.py` (+ `common.py`, configs): commitment-length experiment (6 and 14 ticks) and the real round-robin + replicator run; `tournament.round_robin` now reuses `arena.play_match` and takes `pairs`; tests | (PR link) |
+| 2026-11-29 | Abdullah | `report/report.docx` (whole report, results tables, Appendix A with the hand calculations) and `report/hand_calculations.docx` (questions, hints, answer key), both rebuilt from fixtures and results by `report/tools/` | 98407ee and the commit after it |
+| 2026-11-29 | Shahmeer, Saim, Ali | Hand calculations A.1 (normal form), A.3 (discounting), A.5 (evolutionary), scanned into `report/figures/hand/` | same |
