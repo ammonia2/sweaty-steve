@@ -3,6 +3,18 @@
 One script per result in the report. Every script takes its seeds from a
 config and writes to `results/`, so any figure can be rebuilt.
 
+## First-to-7 Nash vs PPO replays
+
+Run `uv run python -m experiments.score7_replays` from the repository root.
+It plays each of the three Nash scorers (heuristic, stage1-open critic, and
+stage2 critic) against both PPO actors (stage1-open and stage2), with three
+seeds per pairing. This produces 18 ready-to-replay JSONs in
+`results/replays/`, plus per-pairing match and summary CSVs in `results/`.
+The run uses the LP solver, 14-tick look-ahead, `follow="hold"`, and
+`commit=3`; matches stop when either side reaches seven goals or at the
+game's episode time limit. Power-ups are disabled. Seeds and other run
+settings are in `CONFIG` in the script.
+
 ## Heuristic tuning: player terms
 
 **Owner:** Saim. **Needs first:** the match runner (`gtbots/arena.py`).
