@@ -1,0 +1,4 @@
+match,seed,a_on_p1,a_name,b_name,winner,goals_a,goals_b,decisions,ticks,seconds_a,seconds_b,ended_by,replay,bot_log
+0,31000093,1,nash-heuristic-lp-c3,ppo-stage2,b,1,7,812,1624,11.49841331737116,0.017468413105234504,target,replays/score7_nash-heuristic_vs_ppo-stage2_0_seed31000093.json,logs/score7_nash-heuristic_vs_ppo-stage2/score7_nash-heuristic_vs_ppo-stage2_0_seed31000093_bot.log
+1,31000094,0,nash-heuristic-lp-c3,ppo-stage2,b,0,7,461,922,6.7665675522293895,0.011017469223588705,target,replays/score7_nash-heuristic_vs_ppo-stage2_1_seed31000094.json,logs/score7_nash-heuristic_vs_ppo-stage2/score7_nash-heuristic_vs_ppo-stage2_1_seed31000094_bot.log
+2,31000095,1,nash-heuristic-lp-c3,ppo-stage2,b,1,7,743,1486,10.30078737391159,0.014765338506549597,target,replays/score7_nash-heuristic_vs_ppo-stage2_2_seed31000095.json,logs/score7_nash-heuristic_vs_ppo-stage2/score7_nash-heuristic_vs_ppo-stage2_2_seed31000095_bot.log

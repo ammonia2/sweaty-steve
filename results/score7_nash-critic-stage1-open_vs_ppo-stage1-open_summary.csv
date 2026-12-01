@@ -1,0 +1,2 @@
+matches,a_wins,b_wins,draws,a_goals,b_goals,cut_off,ticks,seconds_a,seconds_b,per_side,win_rate,goal_share
+3,3,0,0,21,1,0,11410,88.12166553782299,0.13130765338428319,"{'p1': [2, 2], 'p2': [1, 1]}",1.0,0.9545454545454546

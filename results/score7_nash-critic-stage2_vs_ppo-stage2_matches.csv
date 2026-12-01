@@ -1,0 +1,4 @@
+match,seed,a_on_p1,a_name,b_name,winner,goals_a,goals_b,decisions,ticks,seconds_a,seconds_b,ended_by,replay,bot_log
+0,31000093,1,nash-critic-lp-c3,ppo-stage2,a,6,2,4055,8110,61.40704131871462,0.09137267479673028,time,replays/score7_nash-critic-stage2_vs_ppo-stage2_0_seed31000093.json,logs/score7_nash-critic-stage2_vs_ppo-stage2/score7_nash-critic-stage2_vs_ppo-stage2_0_seed31000093_bot.log
+1,31000094,0,nash-critic-lp-c3,ppo-stage2,a,7,0,1986,3972,27.71907585998997,0.04891985096037388,target,replays/score7_nash-critic-stage2_vs_ppo-stage2_1_seed31000094.json,logs/score7_nash-critic-stage2_vs_ppo-stage2/score7_nash-critic-stage2_vs_ppo-stage2_1_seed31000094_bot.log
+2,31000095,1,nash-critic-lp-c3,ppo-stage2,a,7,0,2347,4694,33.225192103069276,0.052788067143410444,target,replays/score7_nash-critic-stage2_vs_ppo-stage2_2_seed31000095.json,logs/score7_nash-critic-stage2_vs_ppo-stage2/score7_nash-critic-stage2_vs_ppo-stage2_2_seed31000095_bot.log
